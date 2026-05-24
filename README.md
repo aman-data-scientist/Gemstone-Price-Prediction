@@ -22,9 +22,6 @@ This project uses Machine Learning techniques to predict gemstone-related values
 5. Model Training
 6. Prediction & Evaluation
 
-## Output Screenshots
-(Add screenshots here)
-
 ## How to Run
 1. Clone repository
 2. Install requirements
